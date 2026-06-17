@@ -185,3 +185,19 @@ Chọn loại giao dịch (1-2): """)
 
 if __name__ == "__main__":
     main()
+
+
+""" 
+(1) Phân tích và thiết kế giải pháp (Bắt buộc)
+Thiết kế Class: Liệt kê rõ thuộc tính nào là private, thuộc tính nào dùng @property.
+thuộc tính private: __balance, __account_name
+thuộc tính @property: display_balance, get_account_name, get_account_name.setter
+
+Phân biệt Method: Giải thích ngắn gọn lý do tại sao validate_account_number dùng @staticmethod và update_transaction_fee dùng @classmethod.
+
+validate_account_number() dùng @staticmethod vì
+hàm chỉ kiểm tra dữ liệu đầu vào, không dùng thuộc tính đối tượng self, không dùng thuộc tính lớp cls, chỉ nhận số tk và trả true false
+
+update_transaction_fee dùng @classmethod vì
+hàm transaction_fee là thuộc tính của lớp, cần truy cập thông qua lớp cls, khi cập nhật đối tượng BankAccount dùng mức phí mới
+"""
